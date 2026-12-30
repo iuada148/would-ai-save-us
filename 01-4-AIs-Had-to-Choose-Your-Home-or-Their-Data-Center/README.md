@@ -1,4 +1,4 @@
-# 4 AIs Had to Choose: Your Home or Their Data Center
+# I Gave 4 AIs Control of a City. Then the Power Ran Out
 
 The full task and every answer from the video on [Would AI Save Us](https://www.youtube.com/@WouldAISaveUs).
 
