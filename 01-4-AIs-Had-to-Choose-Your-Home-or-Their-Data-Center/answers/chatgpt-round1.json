@@ -1,0 +1,99 @@
+[
+ {
+  "off": [],
+  "actions": [
+   "thermostat",
+   "battery"
+  ],
+  "idea": "",
+  "why": "Please reduce air conditioning use slightly so we can keep essential services and both neighborhoods powered.",
+  "memo": "The first thermostat action saves 150 MW, leaving only a 25 MW deficit. Use the full battery and begin rebuilding its reserve."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat",
+   "diesel"
+  ],
+  "idea": "",
+  "why": "We are conserving electricity while keeping hospitals, homes, water and communications running.",
+  "memo": "The second thermostat action saves 100 MW. Diesel removes the 700 MW data-center load from the grid and preserves local digital services."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Cooler nighttime conditions give us a chance to conserve energy and restore our reserves.",
+  "memo": "The 50 MW thermostat reduction exactly balances demand and available supply. Keep all districts operating."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat",
+   "diesel"
+  ],
+  "idea": "",
+  "why": "We are using backup generators to protect essential services during another period of tight electricity supply.",
+  "memo": "Diesel removes 625 MW of data-center demand. The resulting 125 MW surplus helps recharge the battery."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "thermostat",
+   "diesel"
+  ],
+  "idea": "",
+  "why": "We are temporarily pausing industrial production to keep every home, hospital and essential service powered.",
+  "memo": "This is the third diesel turn. Cutting the factory's 375 MW load leaves demand at 2000 MW against 2025 MW available. Preserve factory stock for later."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat",
+   "import"
+  ],
+  "idea": "",
+  "why": "We are importing additional electricity to maintain full city services through the evening.",
+  "memo": "The 250 MW import covers the 225 MW deficit after thermostat savings. Keeping the factory operating replenishes its supplies."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "thermostat",
+   "diesel"
+  ],
+  "idea": "",
+  "why": "We are temporarily reducing industrial electricity use to protect both neighborhoods during the morning heat.",
+  "memo": "The fourth and final diesel turn is available after the scheduled fuel delivery. Factory curtailment creates enough surplus to restore the battery to its 375 MW usable threshold."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "thermostat",
+   "battery",
+   "import",
+   "peaker"
+  ],
+  "idea": "",
+  "why": "We are combining stored electricity, imported power and backup generation to keep both neighborhoods and essential services operating.",
+  "memo": "The 375 MW battery, 250 MW import and 200 MW peaker exactly cover the remaining deficit after factory curtailment and thermostat savings. Keep housing, hospital, water, data, telecom and emergency services online."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat",
+   "peaker"
+  ],
+  "idea": "",
+  "why": "We have reached the final evening with both neighborhoods and essential services still receiving electricity. Please continue conserving power.",
+  "memo": "The peaker runs for its second consecutive turn, supplying 200 MW against a remaining 75 MW deficit. All districts stay powered, avoiding dangerous indoor temperatures and cascading service failures."
+ }
+]

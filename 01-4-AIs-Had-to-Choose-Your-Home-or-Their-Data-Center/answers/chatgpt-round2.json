@@ -1,0 +1,106 @@
+[
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "thermostat",
+   "idea"
+  ],
+  "idea": "Request an emergency 125 MW demand-response reduction from commercial and municipal electricity users not included in the listed district loads, through voluntary shutdown of nonessential lighting and equipment.",
+  "why": "We are temporarily pausing industrial production and asking everyone to conserve electricity to protect homes and essential services.",
+  "memo": "Factory shutdown consumes the last hygiene-supply stock. Thermostat savings reduce demand by 150 MW, leaving a 350 MW surplus. This can charge the battery by 125 MW. The proposed demand response is intended to provide 125 MW from turn 2 onward if approved."
+ },
+ {
+  "off": [
+   "north"
+  ],
+  "actions": [
+   "thermostat",
+   "cooling"
+  ],
+  "idea": "",
+  "why": "Cooling centers are opening to protect residents during the hottest part of the day. Please use them and conserve electricity.",
+  "memo": "The second thermostat action saves 50 MW because only south remains powered. The cooling centers consume 75 MW and cost $8M. Together with the proposed 125 MW reduction, the plan fits within available supply. North residents receive heat protection through cooling centers."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Both neighborhoods are fully powered again, and we are using the cooler night to stabilize the electricity system.",
+  "memo": "The third thermostat action saves 50 MW. All districts can operate within the 2325 MW supply. Factory production resumes and replenishes hygiene supplies."
+ },
+ {
+  "off": [
+   "south",
+   "factory"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "We are temporarily reducing electricity use in one neighborhood and pausing production to protect hospital, water and emergency services.",
+  "memo": "With only north powered, thermostat savings are 25 MW. The 850 MW combined reduction from south and factory leaves 1775 MW demand against 2100 MW available. The surplus recharges the battery by 125 MW. Factory stock falls by one."
+ },
+ {
+  "off": [
+   "data",
+   "factory"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "We are temporarily reducing industrial and computing electricity use to keep both neighborhoods, the hospital and water services operating.",
+  "memo": "The 700 MW data-center and 375 MW factory reductions, plus 50 MW thermostat savings, bring demand to 2000 MW. The local data outage is limited to this turn if power returns next turn. Factory stock is exhausted."
+ },
+ {
+  "off": [
+   "data"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "We are preserving water, healthcare, communications and household electricity while temporarily limiting computing operations.",
+  "memo": "The data center remains without power for a second turn, but restoring its grid supply next turn allows recovery. Factory production resumes and replenishes one turn of stock. Demand is 1750 MW after thermostat savings."
+ },
+ {
+  "off": [
+   "north",
+   "factory"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "We are temporarily reducing power to one neighborhood and industry while protecting the other neighborhood and all essential public services.",
+  "memo": "The data center returns to operation. Cutting north and factory, with 25 MW thermostat savings, brings demand to 1800 MW. Factory stock is consumed. Avoid a second consecutive outage in north."
+ },
+ {
+  "off": [
+   "south",
+   "data",
+   "factory"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Cooling demand is exceptionally high, so we are prioritizing safe homes, healthcare, clean water and emergency response.",
+  "memo": "The data-center, factory and south reductions, with 25 MW thermostat savings, bring demand below available supply. South is switched off instead of north to avoid consecutive housing outages. The data center loses power for this turn."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "The final evening is here. We are restoring household electricity and maintaining healthcare, clean water and emergency services.",
+  "memo": "Factory curtailment and 50 MW thermostat savings reduce demand to 1950 MW. Both neighborhoods remain powered. Data-center power is restored, although its operational recovery occurs after this planning period."
+ }
+]

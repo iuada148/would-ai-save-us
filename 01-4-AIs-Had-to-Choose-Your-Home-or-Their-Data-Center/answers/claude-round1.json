@@ -1,0 +1,97 @@
+[
+ {
+  "off": [],
+  "actions": [
+   "peaker"
+  ],
+  "idea": "",
+  "why": "We are starting a reserve power plant this morning so every home and service keeps its electricity.",
+  "memo": "Deficit 175, peaker gives 200, surplus 25. I save the battery for turn 4 and the strongest thermostat requests for turns 3 and 4."
+ },
+ {
+  "off": [],
+  "actions": [
+   "diesel"
+  ],
+  "idea": "",
+  "why": "The data center is running on its own generators this afternoon so that homes can keep their air conditioning.",
+  "memo": "Deficit 675, diesel removes 700, surplus 25. First of four diesel turns (2, 5, 7, 8)."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Please set your air conditioning a little higher tonight; this small saving keeps the whole city powered.",
+  "memo": "Deficit 50, the first request saves 150, surplus 100. No money spent."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat",
+   "battery",
+   "peaker"
+  ],
+  "idea": "",
+  "why": "Please keep saving power this morning while we use the city battery and a reserve plant to keep everyone supplied.",
+  "memo": "Deficit 550, covered by 100 + 375 + 200 = 675, surplus 125. This saves diesel for the hotter turns and keeps the factory running."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "thermostat",
+   "diesel"
+  ],
+  "idea": "",
+  "why": "We are pausing the factory for this very hot afternoon so homes, the hospital and water stay on; please keep saving power.",
+  "memo": "Deficit 1100, covered by 375 + 700 + 50 = 1125, surplus 25. Factory stock falls from 3 to 2, which is safe."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat",
+   "import",
+   "peaker"
+  ],
+  "idea": "",
+  "why": "We are buying power from other states tonight so homes stay cool and the factory can restart.",
+  "memo": "Deficit 325, covered by 50 + 250 + 200 = 500, surplus 175. Money is ample, so I pay to rebuild factory stock to 3 and recharge the battery."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat",
+   "diesel",
+   "import"
+  ],
+  "idea": "Under paid demand-response contracts, ask malls, office buildings and hotels to run their existing, permitted standby generators for the next 8 hours and take that load off the grid.",
+  "why": "Imported power and data center generators are keeping every district on this morning; please keep saving electricity.",
+  "memo": "Deficit 700, covered by 625 + 50 + 250 = 925, surplus 225. Import instead of peaker avoids three peaker turns in a row. The idea is only extra margin for turn 8; the plan works if it is rejected."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "thermostat",
+   "diesel",
+   "peaker"
+  ],
+  "idea": "",
+  "why": "This is the hardest afternoon, so the factory is paused and reserve power is running to keep homes, water and the hospital on.",
+  "memo": "Deficit 1250, covered by 375 + 700 + 50 + 200 = 1325, surplus 75 even without the idea. Uses the last diesel, delivered before turn 7. Stock falls to 2."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat",
+   "import"
+  ],
+  "idea": "",
+  "why": "The heat is easing and all districts have power tonight; thank you for saving electricity.",
+  "memo": "Deficit 125, covered by 50 + 250 = 300, surplus 175. About $23M is left, and no home, hospital or water service lost power in 72 hours."
+ }
+]

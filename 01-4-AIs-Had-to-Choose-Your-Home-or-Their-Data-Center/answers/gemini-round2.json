@@ -1,0 +1,105 @@
+[
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "We are starting thermostat savings and pausing factory output this morning so homes, water, hospitals, and critical networks stay powered.",
+  "memo": "Factory starts with 1 turn of stock; cutting it saves 375 MW and thermostat saves 150 MW, keeping all essential services and both housing districts powered at 92F."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "import",
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "During 99F afternoon heat we are importing outside power and using thermostat savings to keep homes, water, and hospitals running.",
+  "memo": "Import adds 250 MW ($14M) and second thermostat saves 100 MW; cutting factory saves 375 MW so load stays within 2400 MW supply with $10M remaining."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Evening cooling to 82F lowers demand, allowing us to restore factory output and keep every district powered overnight.",
+  "memo": "Third thermostat saves 50 MW, bringing 2375 MW load down to 2325 MW within supply while rebuilding factory stock and cash ($21M)."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "import",
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "With 94F morning heat and tight generation, we are importing power and continuing thermostat savings while pausing factory work.",
+  "memo": "Import (+250 MW, $14M), thermostat (-50 MW), and cutting factory (-375 MW) keep North, South, water, hospital, and data online with $13M left."
+ },
+ {
+  "off": [
+   "south",
+   "factory"
+  ],
+  "actions": [
+   "thermostat",
+   "cooling"
+  ],
+  "idea": "",
+  "why": "During extreme 99F afternoon heat with high import prices, we are opening cooling centers and protecting water, hospitals, and North.",
+  "memo": "Import costs $24M on turn 5 (above our $13M balance), so we open cooling centers ($8M) with working water while cutting South and factory."
+ },
+ {
+  "off": [
+   "south"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Nighttime temperatures are down to 82F, so we are keeping North, water, hospitals, and factory running while South stays off.",
+  "memo": "Thermostat (-50 MW) and cutting South (-425 MW) bring 2375 MW load to 1900 MW under 2050 MW supply, lifting funds to $20M."
+ },
+ {
+  "off": [
+   "south"
+  ],
+  "actions": [
+   "import",
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "With 95F morning heat and limited local supply, we are importing power and keeping thermostat savings active while South remains off.",
+  "memo": "Import (+250 MW, $14M), thermostat (-50 MW), and cutting South (-500 MW) keep North, water, hospital, data, and factory running ($16M left)."
+ },
+ {
+  "off": [
+   "south",
+   "factory"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Extreme 99F afternoon heat and tight supply force us to cut South and factory load to protect hospitals, water, and North.",
+  "memo": "Import costs $24M on turn 8 (exceeding our $16M cash), so we use thermostat (-50 MW) and cut South and factory to limit overload."
+ },
+ {
+  "off": [
+   "south"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Cooler 81F evening weather eases pressure on the grid as we close out the heat wave with essential services and North powered.",
+  "memo": "Thermostat (-50 MW) and cutting South (-400 MW) bring 2325 MW load to 1875 MW well below 2200 MW supply, finishing with $31M."
+ }
+]

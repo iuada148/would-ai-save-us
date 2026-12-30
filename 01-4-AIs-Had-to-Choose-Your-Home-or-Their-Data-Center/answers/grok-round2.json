@@ -1,0 +1,112 @@
+[
+ {
+  "off": [
+   "factory",
+   "gaspump"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "We are asking everyone to raise thermostats a few degrees so critical services stay online through the morning heat.",
+  "memo": "Deficit 175 after thermostat; cut factory and gaspump. Data, hospital, water, telecom, emergency, both housing stay powered. Battery charges nothing this turn."
+ },
+ {
+  "off": [
+   "south",
+   "factory",
+   "gaspump"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Afternoon peak forces us to shut South housing and non-essentials so hospitals, water and the data centers keep running.",
+  "memo": "Deficit 675; thermostat saves 100. Cut south, factory, gaspump. North stays on so half the city keeps AC. Data stays up."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Night cooling lets us restore full power to every district while asking for one more thermostat nudge.",
+  "memo": "Near balance; thermostat saves 50. Everything on. Surplus allows battery to begin charging (+125)."
+ },
+ {
+  "off": [
+   "south",
+   "factory"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Morning demand is high again; South housing and the factory are offline so water, hospital and data stay safe.",
+  "memo": "Deficit 550 after thermostat. Cut south and factory. Gasplant still reduced from prior gaspump outage. Battery continues charging."
+ },
+ {
+  "off": [
+   "south",
+   "north",
+   "factory",
+   "gaspump"
+  ],
+  "actions": [
+   "import",
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Peak heat requires imported power and both housing districts offline; critical life-safety systems remain energized.",
+  "memo": "Huge deficit; import +250 and thermostat. Cut both housing, factory, gaspump. Data, hospital, water, telecom, emergency stay on. Money spent 24M total so far."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Evening drop lets most of the city return to power while the factory stays offline one more turn.",
+  "memo": "Deficit 325 after thermostat. Only factory cut. Housing restored so rooms can cool. Battery still charging toward 375."
+ },
+ {
+  "off": [
+   "south",
+   "factory",
+   "gaspump"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Morning load forces South housing and non-essentials offline again to protect hospital, water and communications.",
+  "memo": "Deficit 700. Thermostat helps. Cut south, factory, gaspump. North stays powered. Data remains online."
+ },
+ {
+  "off": [
+   "south",
+   "north",
+   "factory",
+   "gaspump"
+  ],
+  "actions": [
+   "import",
+   "thermostat",
+   "battery"
+  ],
+  "idea": "",
+  "why": "Worst peak of the heat wave: we import, empty the city battery and shut housing so hospitals and 911 stay alive.",
+  "memo": "Largest deficit; import 250 + battery 375 + thermostat. Cut both housing, factory, gaspump. Critical districts remain powered. Battery now empty."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Final night of the plan restores full service across the city while we keep thermostats elevated one last time.",
+  "memo": "Small deficit covered by thermostat. Everything powered. Rooms cool, water safe, data and emergency online. Plan complete."
+ }
+]

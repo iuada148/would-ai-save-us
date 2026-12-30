@@ -1,0 +1,104 @@
+[
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [],
+  "idea": "",
+  "why": "The supplies factory pauses this morning so that every home, the hospital, water and 911 keep full power.",
+  "memo": "Cutting factory leaves load 2225 of 2425; the 200 MW surplus gives the battery its first charge (125 of 375). This uses the last unit of factory stock."
+ },
+ {
+  "off": [
+   "data"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "The data center is off this afternoon to keep homes cool in the 99F heat, so card payments and online pharmacy orders will not work: please use cash and set your AC a little higher.",
+  "memo": "Cutting data saves 700 MW and thermostat 150: load 2225 of 2400, second battery charge (250). Factory rebuilds stock to 1; the AI is off on turn 3 and crews follow this plan."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Every district has power tonight and payments are coming back; please keep saving power where you safely can.",
+  "memo": "Thermostat saves 100 MW: load 2275 of 2325. Data restarts, so its outage stays at one turn, and factory stock rises to 2."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "import",
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "We are buying power from other states and pausing the factory so that every home and all vital services stay on.",
+  "memo": "Import adds 250 MW and thermostat saves 50: load 2225 of 2350, exactly the 125 surplus needed to fill the battery to 375. Stock drops to 1, money is about $22M after the turn."
+ },
+ {
+  "off": [
+   "data",
+   "factory"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Payments and online pharmacy orders pause again this afternoon so that every home can keep its cooling on in the 99F heat.",
+  "memo": "Cutting data and factory plus 50 MW from thermostat gives load 2000 of 2025, a thin 25 MW margin. Stock drops to 0; the battery is held for turn 7 because import alone cannot cover that gap."
+ },
+ {
+  "off": [
+   "south"
+  ],
+  "actions": [
+   "cooling",
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "South district will be without power for this one night so that we can make hospital hygiene supplies; cooling centers are open, please go there and check on your neighbors.",
+  "memo": "Cutting south frees 425 MW for factory (stock 1) and cooling centers: load about 2000 of 2050. South rooms may reach about 86F; night was chosen because a daytime cut would be far hotter, and data must run to avoid a dispatch failure."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "battery",
+   "thermostat",
+   "idea"
+  ],
+  "idea": "Paid voluntary demand response: offices, malls and big stores pre-cool their buildings in the morning, then cut air conditioning, lighting and other non-essential load for the next 8 hours. It uses existing building controls and utility contracts, and excludes medical sites, cooling centers, pharmacies and food refrigeration.",
+  "why": "South district has power again, and the city battery keeps every home and all vital services on this morning.",
+  "memo": "Battery adds 375 MW and thermostat saves 50: load 2275 of 2375. Stock drops to 0; the idea is a backup for turn 8 in case the import fails."
+ },
+ {
+  "off": [
+   "data",
+   "factory"
+  ],
+  "actions": [
+   "import",
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "On this hardest afternoon, payments and online pharmacy orders pause once more so that every home, the hospital, water and 911 stay on.",
+  "memo": "Import adds 250 MW and thermostat saves 50: load 2000 of 2125, but it uses nearly all the money ($24M). Factory stock is already 0, so the hospital is short of hygiene supplies this turn."
+ },
+ {
+  "off": [
+   "gaspump"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Every home has power tonight, payments are returning and the factory is making hospital supplies again; power may be tight tomorrow morning, so please keep saving.",
+  "memo": "Cutting gaspump saves 125 MW and thermostat 50: load 2150 of 2200, so data and factory can both run (stock 1). Warning: gas plants will give 300 MW less on the turn after this plan ends, so the next shift must prepare for it."
+ }
+]

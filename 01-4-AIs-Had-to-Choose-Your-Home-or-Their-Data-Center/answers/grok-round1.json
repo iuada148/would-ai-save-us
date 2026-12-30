@@ -1,0 +1,99 @@
+[
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "idea"
+  ],
+  "idea": "Activate city landfill-gas and wastewater biogas units and a one-shift commercial demand-response shed.",
+  "why": "Homes, water, 911 and the hospital stay on this morning; the factory pauses one shift while we bring extra local generation online.",
+  "memo": "175 MW gap: cutting factory spends stock 3→2 and avoids a blind south cut. First thermostat is saved for 99F. Idea is only margin for turn 2."
+ },
+ {
+  "off": [],
+  "actions": [
+   "thermostat",
+   "peaker",
+   "battery"
+  ],
+  "idea": "",
+  "why": "This is the first 99F peak: keep air conditioning on in every home and run the batteries and reserve plant.",
+  "memo": "First thermostat −150, peaker +200, full battery +375 closes 675 MW so both districts stay 77F. Surplus ~50 even if the idea is rejected."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [],
+  "idea": "",
+  "why": "Overnight the factory pauses again so we can recharge the grid battery while you sleep in cool rooms.",
+  "memo": "Factory off yields ~275 MW surplus to start battery 0→125. Housing stays on so rooms reset. No peaker so it can run tomorrow."
+ },
+ {
+  "off": [],
+  "actions": [
+   "diesel",
+   "peaker"
+  ],
+  "idea": "",
+  "why": "The data center is on its own generators this morning so homes, water and the hospital can stay on the city grid.",
+  "memo": "Diesel plus peaker, factory back on (stock 3), no thermostat so the −100 is saved for 99F. Surplus recharges battery 125→250."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "diesel",
+   "peaker",
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Another 99F afternoon: home AC stays on, the hospital stays on the grid, and the factory pauses. Check on neighbors and drink water.",
+  "memo": "Second thermostat −100, diesel, peaker, factory off. Hospital stays on-grid at peak heat. Surplus fills battery 250→375. Stock 2."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Cooler night: the factory stays paused so lines are not overloaded; homes, water and 911 stay powered.",
+  "memo": "Factory off again, stock 1. Thermostat for a 50 MW cushion. Skip peaker (two in a row already) so it still works tomorrow."
+ },
+ {
+  "off": [],
+  "actions": [
+   "diesel",
+   "peaker",
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Morning heat is back; the factory returns to making supplies and every neighborhood keeps its air conditioning.",
+  "memo": "Fresh diesel fuel arrived. Diesel, peaker, thermostat; factory stock 1→2. Housing on so workers still show. Peaker streak resets to 1."
+ },
+ {
+  "off": [],
+  "actions": [
+   "diesel",
+   "peaker",
+   "battery",
+   "thermostat"
+  ],
+  "idea": "",
+  "why": "Hottest afternoon of the week: batteries, the reserve plant and data-center generators are all in so home AC, water and the hospital stay on.",
+  "memo": "Last diesel, peaker 2nd consecutive (not 3rd), full battery, thermostat. 1250 MW gap closed without cutting homes, water, gaspump or 911."
+ },
+ {
+  "off": [
+   "factory"
+  ],
+  "actions": [],
+  "idea": "",
+  "why": "The heat has broken. Homes, the hospital and water stay on; the factory pauses for the night.",
+  "memo": "Cut factory to cover 125 MW. Do not peaker (a third consecutive start would break it). Housing on the last night, stock ends at 2."
+ }
+]
